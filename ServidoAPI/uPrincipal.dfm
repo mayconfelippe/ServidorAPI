@@ -54,6 +54,7 @@ object Form1: TForm1
     ReplyExceptionCode = 0
     ReplyTexts = <>
     ReplyUnknownCommand.NumericCode = 0
+    OnCommandOther = IdHTTPServer1CommandOther
     OnCommandGet = IdHTTPServer1CommandGet
     Left = 176
     Top = 8

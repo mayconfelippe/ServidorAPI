@@ -3,7 +3,7 @@ object DM: TDM
   Left = 192
   Top = 125
   Height = 150
-  Width = 215
+  Width = 462
   object zCon: TZConnection
     Protocol = 'mysql'
     HostName = 'localhost'
@@ -13,7 +13,7 @@ object DM: TDM
     Left = 32
     Top = 8
   end
-  object ZQuery1: TZQuery
+  object zQry: TZQuery
     Connection = zCon
     SQL.Strings = (
       'SELECT * FROM CLIENTES')
